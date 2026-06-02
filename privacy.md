@@ -1,6 +1,6 @@
  # Privacy Policy
                                                                                                                                                                                                                  
-  **Effective: 2026-05-27**                                 
+  **Effective: 2026-06-02**                                 
 
   Spindle is a vinyl-collection and listening tracker built by Mike                                                                                                                                              
   Warner. This policy describes what data Spindle collects, how it's
@@ -198,3 +198,69 @@
                                                                                                                                                                                                                  
   - General: **info@spindle.app**                                                                                                                                                                                
   - Moderation: **mod@spindle.app**
+
+  ## 11. Users in the EU, UK, and similar jurisdictions
+
+  If you live in the European Economic Area, the United Kingdom, or
+  another jurisdiction with similar privacy laws (e.g., Brazil LGPD,
+  Quebec Law 25, California CCPA), the protections in §§1–10 apply to
+  you and you have additional rights described below.
+
+  ### 11.1 Data controller
+
+  Spindle is operated by Mike Warner. For privacy requests or
+  questions, contact **info@spindle.app**.
+
+  ### 11.2 Legal basis for processing
+
+  Under GDPR and UK GDPR, we rely on the following lawful bases:
+
+  - **Performance of a contract** — account, profile, your collection,
+    spins, social content, and deletion. We can't run Spindle without
+    these.
+  - **Legitimate interest** — product analytics (PostHog) and crash
+    reporting (Sentry), used to improve and stabilize the app. You can
+    object at any time (see §11.3).
+  - **Consent** — Last.fm scrobbling and push notifications. Opt-in
+    only; withdraw at any time in-app or by email.
+  - **Legal obligation and legitimate interest** — moderation under §6.
+
+  ### 11.3 Your rights
+
+  In addition to access, correction, deletion, and export (see §7),
+  you have the right to:
+
+  - **Restrict processing** while we resolve a dispute about your data.
+  - **Object to processing** based on legitimate interest — especially
+    product analytics and crash reporting.
+  - **Withdraw consent** for processing that depends on it (Last.fm
+    scrobbling, push notifications).
+  - **Lodge a complaint** with your local data protection authority.
+    EU members are listed at https://edpb.europa.eu/about-edpb. The UK
+    authority is the Information Commissioner's Office at
+    https://ico.org.uk.
+
+  To exercise any of these rights, email **info@spindle.app**.
+
+  ### 11.4 International data transfers
+
+  Your data is stored on Supabase's US-region servers (see §2).
+  Transfers of personal data from the EEA or UK to the United States
+  are made under Standard Contractual Clauses (SCCs) via our data
+  processing agreement with Supabase. The same legal mechanism covers
+  PostHog (analytics) and Sentry (crash reporting) where they process
+  data outside your region.
+
+  ### 11.5 Retention
+
+  We retain your account data for as long as your Spindle account
+  exists. Upon account deletion (§4), no copy is retained by us.
+  Supabase performs short-window backups on our database for disaster
+  recovery; those backups are subject to Supabase's standard backup
+  policy and not directly accessible to us.
+
+  ### 11.6 Automated decision-making
+
+  We do not use your data to make automated decisions that produce
+  legal or similarly significant effects about you. We do not profile
+  you beyond the aggregate product analytics described in §2.
