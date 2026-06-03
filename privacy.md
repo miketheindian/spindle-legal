@@ -1,6 +1,6 @@
  # Privacy Policy
                                                                                                                                                                                                                  
-  **Effective: 2026-06-02**                                 
+  **Effective: 2026-06-03**                                 
 
   Spindle is a vinyl-collection and listening tracker built by Mike                                                                                                                                              
   Warner. This policy describes what data Spindle collects, how it's
@@ -63,6 +63,14 @@
     spin plus the Last.fm username you authorized it with. Last.fm
     is not contacted unless you explicitly connect your account. See
     Last.fm's privacy policy at https://www.last.fm/legal/privacy.
+  - **Apple In-App Purchase** and **Google Play Billing** handle
+    any optional support tips you choose to send through the tip
+    jar. The transaction is processed by Apple or Google directly;
+    Spindle receives only a confirmation that the tip completed
+    and never sees your payment details or stores any purchase
+    history on our servers. See Apple's privacy policy at
+    https://www.apple.com/legal/privacy and Google's at
+    https://policies.google.com/privacy.
                                                                                                                                                                                                                  
   We don't sell your data, don't share it with advertisers, and don't                                                                                                                                            
   use it for any purpose other than running Spindle.                                                                                                                                                             
