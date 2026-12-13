@@ -1,6 +1,6 @@
  # Privacy Policy
                                                                                                                                                                                                                  
-  **Effective: 2026-06-03**                                 
+  **Effective: 2026-12-12**                                 
 
   Spindle is a vinyl-collection and listening tracker built by Mike                                                                                                                                              
   Warner. This policy describes what data Spindle collects, how it's
@@ -32,9 +32,26 @@
     comments on challenge picks, your optional captions on picks,                                                                                                                                                
     your optional public status note while spinning.
   - **Moderation activity**: reports you file and users you block.                                                                                                                                               
+
+  **Microphone (iPhone and iPad only).** Spindle uses the microphone
+  only when you ask it to: Listen (identify the record playing),
+  listen along (Spindle follows the record while the app is open,
+  either when you turn it on or, if you choose the "Listen when I
+  open Spindle" setting, when you open the app), and the visualizer.
+  iOS shows its orange microphone indicator whenever it's on.
+  Listening stops when you leave the app or lock the screen.
+  Spindle never records, stores, or uploads what the microphone
+  hears. To identify a song, Apple's ShazamKit turns a few seconds
+  of audio into a fingerprint on your device, and only that
+  fingerprint is sent to Apple (see "Apple ShazamKit" below). The
+  visualizer reads sound levels on the device and sends nothing. If
+  you record a visualizer clip with room audio turned on, that audio
+  goes into the video on your device and leaves it only if you
+  share it. You can turn
+  microphone access off any time in Settings → Spindle.
                                                                                                                                                                                                                  
   Spindle does **not** collect device contacts, location, photos,
-  or any third-party tracking identifiers.                                                                                                                                                                                          
+  audio recordings, or any third-party tracking identifiers.                                                                                                                                                                                          
    
   ## 2. Third-party services                                                                                                                                                                                     
                                                             
@@ -63,6 +80,13 @@
     spin plus the Last.fm username you authorized it with. Last.fm
     is not contacted unless you explicitly connect your account. See
     Last.fm's privacy policy at https://www.last.fm/legal/privacy.
+  - **Apple ShazamKit** identifies songs when you use Listen or
+    listen along. A short audio fingerprint, made on your device, is
+    sent to Apple's Shazam catalog, which returns the song's title
+    and artist. No audio recording and no Spindle account details
+    are sent. Spindle then matches the song against your collection
+    on your device. See Apple's privacy policy at
+    https://www.apple.com/legal/privacy.
   - **Apple In-App Purchase** and **Google Play Billing** handle
     any optional support tips you choose to send through the tip
     jar. The transaction is processed by Apple or Google directly;
